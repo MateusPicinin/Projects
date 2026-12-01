@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmes</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Título</th>
+                    <th>Gênero</th>
+                    <th>Ano de lançamento</th>
+                    <th>Ações</th>
+                </tr>
+
+            </thead>
+            <tbody id="tabelacorpo">
+
+            </tbody>
+        </table>
+    </div>
+    <div class="card">
+        <h1>Cadastro</h1>
+        <input type="text" id="titulo" placeholder="Digite o titulo">
+        <input type="text" id="genero" placeholder="Digite o genero">
+        <input type="number" id="ano" placeholder="Digite o ano do filme">
+        <button class="btn" id="btn">Enviar</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

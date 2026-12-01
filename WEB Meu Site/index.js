@@ -24,7 +24,7 @@ botaoMachineLearning.addEventListener('click', function() {
 const botaoJokenpo = document.getElementById('BtnJokenpo');
 
 botaoJokenpo.addEventListener('click', function() {
-    window.open('https://github.com/MateusPicinin/Projects/tree/main/Python%20Batalha%20Naval', '_blank');
+    window.open('https://github.com/MateusPicinin/Projects/tree/main/Jokenpo', '_blank');
 });
 
 

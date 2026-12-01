@@ -162,17 +162,16 @@ section {
   display: flex;
   padding: 32px 50px;
   text-align: center;
-  gap: 8%;
-  height: 80vh;
+  gap: 4%;
+  height: 90vh;
 }
-
 
 .cardsecao3 {
-  background-color:burlywood ;
+  background-color: burlywood;
   border: 3px solid black;
   width: 48%;
+  height: 100%;
 }
-
 
 .cardsecao3 h2{
   font-size: 2.3vw;
@@ -229,16 +228,15 @@ section {
   padding: 32px 20px;
   text-align: center;
   width: 100%;
-  gap: 8%;
-  height: 50vh;
-
+  gap: 4%;
+  height: 55vh;
 }
-
 
 .cardsecao4{
   background-color: rgb(170, 111, 33);
   border: 3px solid black;
-
+  width: 48%;
+  height: 100%;
 }
 
 

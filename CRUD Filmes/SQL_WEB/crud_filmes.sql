@@ -1,0 +1,11 @@
+CREATE DATABASE Crud_Filmes;
+USE Crud_Filmes;
+
+
+CREATE TABLE filmes(
+id_filmes INT AUTO_INCREMENT PRIMARY KEY,
+titulo VARCHAR(45) NOT NULL,
+genero VARCHAR(45) NOT NULL,
+ano_lancamento INT NOT NULL,
+ativo INT DEFAULT 1
+);
